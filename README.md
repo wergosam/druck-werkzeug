@@ -7,6 +7,8 @@ Drucker **finden und einrichten**, **Probleme suchen und beheben**, **Aufträge 
 zeigt mit einer **Ampel** auf einen Blick, ob alles in Ordnung ist. Alle Erklärungen stehen als Tooltipps direkt
 an den Knöpfen: einfach den Mauszeiger kurz darüber halten.
 
+![Druck-Werkzeug: Hauptfenster mit Ampel, Druckerliste und Menü](screenshots/druck-de.webp)
+
 ## Installation
 **Arch / Manjaro (AUR):** `yay -S druck-werkzeug` (oder ein anderer AUR-Helfer). Danach erscheint „Druck-Werkzeug“ im
 Anwendungsmenü (Kategorie System/Einstellungen); in der Konsole startet `druck-werkzeug` die Oberfläche.
@@ -19,6 +21,31 @@ Die Umschaltung gilt sofort, ohne Neustart (Protokoll, Reiter und Auswahl bleibe
 Ohne Auswahl wird die Systemsprache verwendet; für einen einzelnen Start geht auch `druck-werkzeug --lang fr`.
 Übersetzt sind Oberfläche, Tooltips sowie die Ausgaben im Protokoll und auf der Konsole. Die Übersetzungen liegen in `druck/translations/`
 (Schlüssel = deutscher Originaltext; fehlt ein Eintrag, erscheint der deutsche Text).
+
+<details>
+<summary>Dasselbe Fenster in den anderen Sprachen (Screenshots)</summary>
+
+**English**
+
+![Druck-Werkzeug auf Englisch](screenshots/druck-en.webp)
+
+**Français**
+
+![Druck-Werkzeug auf Französisch](screenshots/druck-fr.webp)
+
+**Italiano**
+
+![Druck-Werkzeug auf Italienisch](screenshots/druck-it.webp)
+
+**Español**
+
+![Druck-Werkzeug auf Spanisch](screenshots/druck-es.webp)
+
+**Português (Brasil)**
+
+![Druck-Werkzeug auf Portugiesisch (Brasilien)](screenshots/druck-br.webp)
+
+</details>
 
 ## Starten
 ```

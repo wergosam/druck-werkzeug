@@ -43,5 +43,6 @@ package() {
 
   # Dokumentation und Lizenz
   install -Dm644 README.md "$pkgdir/usr/share/doc/$pkgname/README.md"
+  install -Dm644 screenshots/*.webp -t "$pkgdir/usr/share/doc/$pkgname/screenshots/"
   install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
