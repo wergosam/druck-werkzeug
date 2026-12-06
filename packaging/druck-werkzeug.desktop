@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Druck-Werkzeug
+GenericName=Drucker-Diagnose
+Comment=Druckprobleme unter Linux (CUPS) finden und beheben
+Comment[en]=Find and fix printing problems on Linux (CUPS)
+Exec=druck-werkzeug gui
+Icon=druck-werkzeug
+Terminal=false
+Categories=System;Settings;HardwareSettings;Printing;
+Keywords=Drucker;Drucken;CUPS;Printer;Print;Diagnose;

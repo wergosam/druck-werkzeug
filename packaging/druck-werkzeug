@@ -1,0 +1,7 @@
+#!/bin/sh
+# Starter für das Druck-Werkzeug.
+#   druck-werkzeug            -> grafische Oberfläche
+#   druck-werkzeug auto       -> Schnellcheck auf der Konsole (alle Befehle: --help)
+export PYTHONPATH="/usr/lib/druck-werkzeug${PYTHONPATH:+:$PYTHONPATH}"
+[ "$#" -eq 0 ] && set -- gui
+exec python3 -m druck "$@"
