@@ -1,7 +1,7 @@
 # Maintainer: Jürg Rechsteiner <info@computer-experte.ch>
 pkgname=druck-werkzeug
-pkgver=1.4.0
-pkgrel=0
+pkgver=1.4.1
+pkgrel=1
 pkgdesc='Druckprobleme unter Linux (CUPS) diagnostizieren und beheben – grafisch und auf der Konsole'
 arch=('any')
 url='https://github.com/wergosam/druck-werkzeug'

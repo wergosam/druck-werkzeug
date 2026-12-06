@@ -1,6 +1,6 @@
 pkgbase = druck-werkzeug
 	pkgdesc = Druckprobleme unter Linux (CUPS) diagnostizieren und beheben – grafisch und auf der Konsole
-	pkgver = 1.0.0
+	pkgver = 1.4.1
 	pkgrel = 1
 	url = https://github.com/wergosam/druck-werkzeug
 	arch = any
@@ -15,7 +15,7 @@ pkgbase = druck-werkzeug
 	optdepends = nss-mdns: Netzwerknamen wie drucker.local
 	optdepends = ipp-usb: USB-Drucker treiberlos betreiben
 	optdepends = usbutils: USB-Drucker erkennen (lsusb)
-	source = druck-werkzeug-1.0.0.tar.gz::https://github.com/wergosam/druck-werkzeug/archive/refs/tags/v1.0.0.tar.gz
+	source = druck-werkzeug-1.4.1.tar.gz::https://github.com/wergosam/druck-werkzeug/archive/refs/tags/v1.4.1.tar.gz
 	sha256sums = SKIP
 
 pkgname = druck-werkzeug
